@@ -1,8 +1,8 @@
 # Hi, I'm Moe 👋
 
-## SOC Analyst | Aspiring Penetration Tester
+## Aspiring SOC Analyst | Aspiring Penetration Tester
 
-I am a cybersecurity analyst focused on security operations, alert triage, incident response, and threat detection, and I am building offensive skills toward penetration testing and red teaming. I hold the Google Cybersecurity Professional Certificate and build hands-on skills through structured labs and portfolio projects.
+I am an entry-level cybersecurity professional focused on security operations, alert triage, incident response, and threat detection, and I am building offensive skills toward penetration testing and red teaming. I hold the Google Cybersecurity Professional Certificate and build hands-on skills through structured labs and portfolio projects.
 
 ### About Me
 
@@ -21,7 +21,7 @@ I am a cybersecurity analyst focused on security operations, alert triage, incid
 - MITRE ATT&CK, Cyber Kill Chain, NIST CSF
 
 **Network & Traffic Analysis**
-- Wireshark, tcpdump, TShark, Zeek, Snort
+- Wireshark, tcpdump, TShark
 - TCP/IP, DNS, DHCP, HTTP/HTTPS, packet analysis
 
 **Security Tools & Systems**
@@ -39,12 +39,16 @@ I am a cybersecurity analyst focused on security operations, alert triage, incid
 - 💻 [Hack The Box Security Reports](https://github.com/moe515/HTB-Reports) — Authorized security labs covering enumeration, findings, remediation, defensive detection notes, and technical reporting
 - ⚔️ [Jr Penetration Tester Portfolio](https://github.com/moe515/jr-penetration-tester-portfolio) — TryHackMe Jr Penetration Tester write-ups: recon, IDOR, authentication flaws, upload bypass, RCE, and pentest reporting
 
-### Certification & Current Focus
+### Certifications & Completed Paths
 
 - ✅ Google Cybersecurity Professional Certificate
+- ✅ Hack The Box Academy — Junior Cybersecurity Analyst path
+- ✅ TryHackMe — Jr Penetration Tester, Cyber Security 101, Pre Security
 - 📚 CompTIA Security+ (SY0-701) — Currently preparing
+
+### Current Focus
+
 - 🛡️ SOC Level 1 skills and hands-on labs
-- ⚔️ TryHackMe Jr Penetration Tester path
 - 🔍 Incident response, threat hunting, and network traffic analysis
 - 📝 Professional security reporting
 
